@@ -497,6 +497,12 @@ The engine is independent. It never imports from, and is never graded by, any
 consumer. SNOW Guard AI is its first reference integration — not its reason to
 exist.
 
+## Citing
+
+If you use Limnex UIE in research, please cite the release. The details are in
+[CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button (in the About panel) gives
+them as APA or BibTeX.
+
 ## Acknowledgements
 
 Limnex UIE was built with the help of AI coding tools, including Anthropic's Claude Code.
