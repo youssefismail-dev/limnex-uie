@@ -167,8 +167,8 @@ once on held-out phishing that appeared **after** UIE's training data ended.
   - Phishing caught at 1% false alarms rose by **+2.7 to +24 points** on the primary test set.
   - The gain was largest when real data was scarce.
   - In each test, at most 1 of the 2,000 bootstrap resamples had a gain at or below zero.
-- **Helping more than the best simpler generator is mostly NOT shown on the primary test set
-  (S2: 1 of 6).**
+- **UIE came out ahead of the best simpler generator in 5 of 6 settings on the primary test set, but
+  by small margins; only 1 lead is large enough to prove (S2: 1 of 6 holds).**
   - UIE comes out ahead in 5 of the 6 settings, but only by 0.7 to 2.5 points, and only one lead
     survives the correction for multiple tests (the n-gram LR at 100k).
   - The LSTM, the best baseline in Q1, is usually the closest competitor.
