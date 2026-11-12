@@ -176,9 +176,17 @@ merely tired.
   training data as from held-out data.
 - **There is enough data.** A plain character 6-gram model, trained on the same 8,272
   phishing training queries, writes queries the detector barely tells apart from real
-  ones: **+0.036, against the transformer's +0.124 at the same sample size.** This is one
+  ones: **+0.036, against the transformer's +0.124 at the same sample size.** ~~This is one
   of the programme's most important and least comfortable findings — the limitation is
-  the transformer's behaviour, not data scarcity.
+  the transformer's behaviour, not data scarcity.~~
+
+  > **Corrected 2026-11-12.** The struck sentence repeated a reading that E13-D itself
+  > withdrew (`research/e13/E13D_RESULTS.md`, "In plain words" and §5). The 6-gram reaches
+  > +0.036 mostly by copying: 55.3% of its queries are exact training queries, against
+  > 40.3% of real ones. Where a 6-gram writes as many new strings as the transformer
+  > (benign P1Q1 and free benign queries), its tell is no lower. What stands: the data is
+  > not the limit (the 6-gram's tell stops falling at half the data; DX3, DX7). What does
+  > not: that a simpler model gets more out of the same data.
 - **DX8 split each cell's tell into "the field itself" and "the context the model wrote
   before it".** This is what later made the phishing cell explicable (§5.3).
 
@@ -434,9 +442,15 @@ fitting the data and still failing to deceive the discriminator.
 
 **(d) It is not a data-volume problem.** A plain character 6-gram model, trained on the
 same 8,272 phishing training queries, scores **+0.036** where the transformer scores
-+0.124 at the same sample size. The data is sufficient for a simple model to nearly pass.
++0.124 at the same sample size. ~~The data is sufficient for a simple model to nearly pass.
 The limitation is in how the transformer generalises — it learns a smoother, more
-inventive distribution than the lumpy, repetitive truth.
+inventive distribution than the lumpy, repetitive truth.~~
+
+> **Corrected 2026-11-12** (as in §3.3). The 6-gram nearly passes mostly by copying (55.3%
+> exact training queries, against a real 40.3%), and where a 6-gram writes as many new
+> strings as the transformer its tell is no lower (E13-D §5). So (d) shows that the data is
+> not the limit, and nothing more. The engine's smoother, more inventive behaviour is
+> finding (b).
 
 **What this means in practice.** The weakness is narrow and well-bounded. It concerns
 query strings on phishing URLs, which occur on about 4.7% of free-mode phishing output.
