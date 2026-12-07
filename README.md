@@ -5,6 +5,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 [![Model: 25.5M parameters, trained from scratch](https://img.shields.io/badge/model-25.5M%20params%2C%20from%20scratch-orange)](MODEL_CARD.md)
+[![Technical report DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946959.svg)](https://doi.org/10.5281/zenodo.24946959)
 
 **A generative model of URLs, trained from scratch.** It reads millions of real
 URLs, learns how the web names things, and invents new ones — benign and
@@ -15,6 +16,10 @@ them from held-out real URLs no better than it separates two real samples (withi
 its 0.05 margin). Their vocabulary does not yet: a detector that checks whether
 each word occurs in real data can tell them apart. See
 [Known limitations](#known-limitations-and-future-work).
+
+**Technical report:** the full study (design, realism tests, usefulness tests and limits) is on Zenodo:
+[Limnex UIE: A Character-Level Generator of Realistic URLs for Phishing-Detector Research, Graded Field by
+Field](https://doi.org/10.5281/zenodo.24946959) (preprint, 7 December 2026).
 
 <p align="center">
   <img src="docs/limnex-uie-demo.gif" alt="Terminal demo: uie generate writes ten benign URLs (shown defanged) after the safety notice and the gate report; uie score gives example.com/about-us an llr of 1.13 and secure-login.example.com/account/verify an llr of 13.17" width="100%">
@@ -500,9 +505,13 @@ exist.
 
 ## Citing
 
-If you use Limnex UIE in research, please cite the release. The details are in
-[CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button (in the About panel) gives
-them as APA or BibTeX.
+To cite the study, cite the technical report:
+
+> Sayed, Y. I. M. (2026). *Limnex UIE: A Character-Level Generator of Realistic URLs for Phishing-Detector
+> Research, Graded Field by Field* (Version 1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24946959
+
+To cite the software itself, the details are in [CITATION.cff](CITATION.cff); GitHub's "Cite this repository"
+button (in the About panel) gives them as APA or BibTeX.
 
 ## Acknowledgements
 
